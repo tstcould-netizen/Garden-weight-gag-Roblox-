@@ -1,0 +1,6 @@
+{
+  "name": "GardenWeight",
+  "description": "Kalkulator base weight dan pemindai foto kartu pet Grow a Garden dengan analisis AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

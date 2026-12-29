@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">GardenWeight</string>
+    <string name="tab_scan">Pindai</string>
+    <string name="tab_manual">Manual</string>
+    <string name="tab_history">Riwayat</string>
+    <string name="cd_hero_banner">Ilustrasi kura-kura kristal di atas timbangan rumah kaca</string>
+    <string name="cd_empty_history">Ilustrasi tunas tanaman dan kaca pembesar di sebelah timbangan</string>
+    <string name="cd_pet_photo">Foto kartu pet Grow a Garden yang dipindai</string>
+    <string name="cd_copy_result">Salin ringkasan hasil perhitungan</string>
+    <string name="cd_save_history">Simpan ke riwayat</string>
+    <string name="cd_delete_item">Hapus riwayat ini</string>
+</resources>
